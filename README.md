@@ -1,2 +1,2 @@
 # StoreReviewAgent
-This is a pizza restaurant rview agent, wich we can run locally    : )
+This is a pizza restaurant rview agent, which we can run locally    : )
